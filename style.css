@@ -1,0 +1,83 @@
+.acb{
+    background-color: rgb(166, 153, 238);
+}
+h2{
+    border-color: rgb(113, 79, 145);
+    border-radius: 10px;
+    border: 2px solid red;
+    text-align: center;
+}
+.aa{
+    color: red;
+    text-align: left;
+}
+.ac{
+    color: green;
+    text-align: left;
+}
+.ab{
+text-align: center;
+background-color: yellow;
+}
+img{
+    width: auto;
+    height: 350px;
+}
+body{
+  text-align: center;  
+}
+span{
+    background-color: yellow;
+}
+h1{
+    color: green;
+    border: 2px;
+    text-align: center;
+    background-color: yellow;
+}
+li{
+    text-align: left;
+}
+form,
+label,
+input{
+    text-align: start;
+}
+.abc{
+    color: green;
+}
+button{
+    color: white;
+    background-color: rgb(102, 102, 255);
+    width: 300px;
+    height: 100px;
+}
+.tr{
+    background-color: black;
+    width: 1000px;
+    height: 50px;
+    color: white;
+}
+.tsb{
+    background-color: red;
+    height: 50px;
+    width: 200px;
+    color: white;
+}
+.aaaa{
+    background-color: green;
+    height: 50px;
+    width: 200px;
+    color: white;
+}
+.bbbb{
+    background-color: blue;
+    width: 1000px;
+    height: 50px;
+    color: white;
+}
+iframe{
+    width: 1200px;
+    height: 650px;
+    border-radius: 10px;
+}
